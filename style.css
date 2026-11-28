@@ -1,27 +1,17 @@
 /* ==========================================================================
    Tokens
    ========================================================================== */
+/* The brand's colours -- --coral, --coral-strong (hover), --coral-ink (coral for
+   small text), --on-coral, --bg, --bg-alt, --surface, --text, --muted, --border --
+   and the tracks' opacity and filter, per theme, are in tokens.css, which
+   update_brand.py writes from the brand.  Below: what the site derives from them. */
 :root {
-  /* Brand coral, tuned per theme (same OKLCH hue as the logo's #E85A4F):
-     a touch deeper on light backgrounds, a touch lighter on dark ones. */
-  --coral: #E04940;
-  --coral-strong: #CB3A32;   /* hover */
-  --coral-ink: #C23E34;      /* coral for small text */
-  --on-coral: #FFFFFF;       /* text on coral fills */
   --coral-soft: color-mix(in srgb, var(--coral) 10%, transparent);
   --coral-line: color-mix(in srgb, var(--coral) 35%, transparent);
   --coral-glow: color-mix(in srgb, var(--coral) 28%, transparent);
 
-  --bg: #FBFAF8;
-  --bg-alt: #F3F1EE;
-  --surface: #FFFFFF;
-  --text: #1A1D24;
-  --muted: #5B6170;
-  --border: rgba(20, 24, 33, 0.09);
   --shadow: 0 1px 2px rgba(20, 24, 33, 0.04), 0 8px 24px rgba(20, 24, 33, 0.06);
-  --nav-bg: rgba(251, 250, 248, 0.8);
-  --tracks-opacity: 0.12;
-  --tracks-filter: none;
+  --nav-bg: color-mix(in srgb, var(--bg) 80%, transparent);
 
   --radius: 14px;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -32,41 +22,17 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --coral: #EE6A5D;
-    --coral-strong: #F47E72;
-    --coral-ink: #F27F73;
-    --on-coral: #0E1117;
     --coral-soft: color-mix(in srgb, var(--coral) 14%, transparent);
-    --bg: #0E1117;
-    --bg-alt: #131720;
-    --surface: #171C26;
-    --text: #EEF0F4;
-    --muted: #9AA2B2;
-    --border: rgba(255, 255, 255, 0.08);
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 32px rgba(0, 0, 0, 0.35);
-    --nav-bg: rgba(14, 17, 23, 0.75);
-    --tracks-opacity: 0.10;
-    --tracks-filter: invert(1);
+    --nav-bg: color-mix(in srgb, var(--bg) 75%, transparent);
     color-scheme: dark;
   }
 }
 
 :root[data-theme="dark"] {
-  --coral: #EE6A5D;
-  --coral-strong: #F47E72;
-  --coral-ink: #F27F73;
-  --on-coral: #0E1117;
   --coral-soft: color-mix(in srgb, var(--coral) 14%, transparent);
-  --bg: #0E1117;
-  --bg-alt: #131720;
-  --surface: #171C26;
-  --text: #EEF0F4;
-  --muted: #9AA2B2;
-  --border: rgba(255, 255, 255, 0.08);
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 32px rgba(0, 0, 0, 0.35);
-  --nav-bg: rgba(14, 17, 23, 0.75);
-  --tracks-opacity: 0.10;
-  --tracks-filter: invert(1);
+  --nav-bg: color-mix(in srgb, var(--bg) 75%, transparent);
   color-scheme: dark;
 }
 

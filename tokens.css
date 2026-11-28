@@ -1,0 +1,55 @@
+/* The brand's colours, from RadMap/brand at commit ee95fe247547.
+   Written by update_brand.py: do not edit; change the brand and run it. */
+:root {
+  --coral: #E04940;
+  --coral-strong: #CB3A32;
+  --coral-ink: #C23E34;
+  --on-coral: #FFFFFF;
+  --bg: #FBFAF8;
+  --bg-alt: #F3F1EE;
+  --surface: #FFFFFF;
+  --text: #1A1D24;
+  --muted: #5B6170;
+  --text-reading: #363B46;
+  --border: rgba(20, 24, 33, 0.09);
+  --border-solid: #E4E1DC;
+  --rule: #D5D8DD;
+  --tracks-opacity: 0.12;
+  --tracks-filter: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --coral: #EE6A5D;
+    --coral-strong: #F47E72;
+    --coral-ink: #F27F73;
+    --on-coral: #0E1117;
+    --bg: #0E1117;
+    --bg-alt: #131720;
+    --surface: #171C26;
+    --text: #EEF0F4;
+    --muted: #9AA2B2;
+    --text-reading: #B0B7C4;
+    --border: rgba(255, 255, 255, 0.08);
+    --border-solid: #262C38;
+    --tracks-opacity: 0.1;
+    --tracks-filter: invert(1);
+  }
+}
+
+:root[data-theme="dark"] {
+  --coral: #EE6A5D;
+  --coral-strong: #F47E72;
+  --coral-ink: #F27F73;
+  --on-coral: #0E1117;
+  --bg: #0E1117;
+  --bg-alt: #131720;
+  --surface: #171C26;
+  --text: #EEF0F4;
+  --muted: #9AA2B2;
+  --text-reading: #B0B7C4;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-solid: #262C38;
+  --tracks-opacity: 0.1;
+  --tracks-filter: invert(1);
+}
