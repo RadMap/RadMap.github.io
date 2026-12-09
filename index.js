@@ -121,7 +121,7 @@ gallery.addEventListener("keydown", (e) => {
 });
 const openGallery = () => {
     if (gallery.open) return;
-    // Nothing loads before the gallery is opened; then all three load at once, so a
+    // Nothing loads before the gallery is opened; then all of them load at once, so a
     // tab never shows an empty frame while its picture arrives.
     gallery.querySelectorAll("img").forEach((img) => { img.loading = "eager"; });
     gallery.showModal();

@@ -1,0 +1,1 @@
+RadMap/brand (https://github.com/RadMap/brand.git) at commit ee95fe24754701aa454d7a51ad0a3bc026b5e959, taken by update_brand.py.
