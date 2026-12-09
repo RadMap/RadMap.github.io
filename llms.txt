@@ -6,7 +6,7 @@ RadMap is for radiation protection and shielding work: calculating the external 
 
 What RadMap does:
 
-- Geometry: nested boxes, tubes and spheres (tubes and spheres can be hollow or cut open with angles), positioned and rotated in a 3D view inside a world box. Any part can be saved as a reusable volume.
+- Geometry: nested boxes, tubes and spheres (tubes and spheres can be hollow or cut open with angles), positioned and rotated in a 3D view inside a world box. Any part can be saved as a reusable volume. The 3D view can colour every solid by its material, with a legend, to check the model before a run.
 - Materials: predefined materials from the NIST database, mixes of materials by mass fraction (such as concrete with iron ore), plus user-defined materials, elements and isotopes; material libraries can be imported and exported.
 - Sources: any solid can be made radioactive, with a large choice of radioactive isotopes. Activity in becquerels or curies, as a total or per mass or volume of the solid; optionally following the full decay chain. Sources use the decay scheme of the ground-state nucleus (so Tc-99 does not give the dose rate of Tc-99m).
 - Dose quantities, scored by box-shaped dose maps that do not disturb the transport:
@@ -15,7 +15,7 @@ What RadMap does:
   - Air kerma in Gy/h, for instrument calibration such as ionisation chambers (ICRP 74, 10 keV to 10 MeV).
 - Optional electron transport, for bremsstrahlung from high-energy beta emitters (such as Sr-90/Y-90 or P-32) in high-Z shielding like lead or tungsten.
 - Shielding, scatter and skyshine: every photon is followed through the shields and through the walls, floors, air and ground modelled around them, so all three come out of one calculation, with no buildup factors to look up and no separate skyshine mode. The V&V report covers all three.
-- Results: each dose map shows its dose rate with its statistical uncertainty. A PDF report lists dose maps, sources, the publications behind the numbers, and a picture of the 3D scene. Inputs are locked while results are attached.
+- Results: each dose map shows its dose rate with its statistical uncertainty. A results view colours the dose maps of one quantity by their dose rate on a log scale, and hatches those whose relative uncertainty is above a threshold the user chooses (1 % to 50 %, or off). A PDF report lists dose maps, sources, the publications behind the numbers, and a picture of the 3D scene. Inputs are locked while results are attached.
 - Verification and validation: every release comes with a V&V report, generated from RadMap's tests. It shows each result next to its reference: published data, or measurements from shielding experiments. Projects shipped with RadMap let a user check that an installation reproduces the released results.
 - Run time: grows linearly with the number of primary particles; ten times more particles reduce the uncertainty about threefold. As a guide, 10^6 primary particles (which needs a full license) in a typical geometry take about 30 seconds on a standard laptop, with a statistical uncertainty of the calculated dose rates below 5 %.
 

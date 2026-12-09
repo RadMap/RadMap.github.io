@@ -36,10 +36,11 @@
       "featureList": [
         "Full Monte Carlo radiation transport, multi-threaded",
         "Shielding, scatter and skyshine in one calculation, with no buildup factors",
-        "3D geometry of nested boxes, tubes and spheres",
+        "3D geometry of nested boxes, tubes and spheres, viewable coloured by material",
         "Materials from the NIST database and user-defined materials",
         "Radioactive sources with optional full decay chain",
         "Effective dose, ambient dose equivalent H*(10) and air kerma",
+        "A results view colouring each dose map by its dose rate",
         "PDF reports listing the conversion coefficient publications",
         "A verification and validation report with every release"
       ],
@@ -181,7 +182,7 @@
                 <span class="acc-icon"><svg viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="m3 7 9 5 9-5M12 12v10"/></svg></span>
                 <span class="acc-title">3D geometry builder</span>
               </summary>
-              <p>Build your environment from nested boxes, tubes and spheres – with adjustable opening angles for shielding containers and shells. Position and rotate each solid in the 3D view, and save any part as a reusable volume for other projects.</p>
+              <p>Build your environment from nested boxes, tubes and spheres – with adjustable opening angles for shielding containers and shells. Position and rotate each solid in the 3D view, and save any part as a reusable volume for other projects. Colour the view by material, with a legend, to check what every solid is made of before you run.</p>
             </details>
             <details name="features">
               <summary>
@@ -214,9 +215,9 @@
             <details name="features">
               <summary>
                 <span class="acc-icon"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Z"/><path d="M14 3v6h6M8 17v-3M12 17v-6M16 17v-4"/></svg></span>
-                <span class="acc-title">Results &amp; PDF reports</span>
+                <span class="acc-title">Results view &amp; PDF reports</span>
               </summary>
-              <p>Every dose map shows its dose rate with its statistical uncertainty. A PDF report records the dose rates, the sources, the publications behind the numbers and a picture of the 3D scene.</p>
+              <p>Every dose map shows its dose rate with its statistical uncertainty. The results view colours the dose maps by their dose rate on a log scale, so you see at a glance where the dose is, and hatches those less precise than the threshold you choose. A PDF report records the dose rates, the sources, the publications behind the numbers and a picture of the 3D scene.</p>
             </details>
             <details name="features">
               <summary>
@@ -256,6 +257,7 @@
                   <div><dt>Placement</dt><dd>Position and rotation relative to the parent solid</dd></div>
                   <div><dt>Materials</dt><dd>Predefined materials from the NIST database, mixes of them, or your own materials, elements and isotopes</dd></div>
                   <div><dt>Reuse</dt><dd>Save any part as a volume and load it into other projects</dd></div>
+                  <div><dt>Check</dt><dd>Colour the 3D view by material, with a legend naming each</dd></div>
                 </dl>
               </div>
               <div class="step-panel" role="tabpanel" id="step-2" aria-labelledby="tab-2" hidden>
@@ -294,6 +296,7 @@
                 <h3>Collect results</h3>
                 <p>Each dose map shows its dose rate with its statistical uncertainty.</p>
                 <dl class="facts">
+                  <div><dt>Results view</dt><dd>Dose maps coloured by dose rate on a log scale; values less precise than your threshold hatched</dd></div>
                   <div><dt>PDF report</dt><dd>Dose rates, sources and a picture of the 3D scene</dd></div>
                   <div><dt>Traceability</dt><dd>Every report lists the publications behind its numbers</dd></div>
                   <div><dt>Project lock</dt><dd>Inputs are locked while results are attached, so the two always match</dd></div>
