@@ -448,25 +448,31 @@
       <div class="gallery-head">
         <h2 id="gallery-title">Screenshots</h2>
         <div class="gallery-tabs" role="tablist" aria-label="Screenshots">
-          <button type="button" role="tab" id="gallery-tab-1" aria-controls="gallery-shot-1" aria-selected="true">Main window</button>
-          <button type="button" role="tab" id="gallery-tab-2" aria-controls="gallery-shot-2" aria-selected="false" tabindex="-1">Material editor</button>
-          <button type="button" role="tab" id="gallery-tab-3" aria-controls="gallery-shot-3" aria-selected="false" tabindex="-1">Report</button>
+          <button type="button" role="tab" id="gallery-tab-1" aria-controls="gallery-shot-1" aria-selected="true">Results view</button>
+          <button type="button" role="tab" id="gallery-tab-2" aria-controls="gallery-shot-2" aria-selected="false" tabindex="-1">Materials in 3D</button>
+          <button type="button" role="tab" id="gallery-tab-3" aria-controls="gallery-shot-3" aria-selected="false" tabindex="-1">Material editor</button>
+          <button type="button" role="tab" id="gallery-tab-4" aria-controls="gallery-shot-4" aria-selected="false" tabindex="-1">Report</button>
         </div>
         <button type="button" class="icon-btn gallery-close" aria-label="Close screenshots">
           <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         </button>
       </div>
       <figure class="gallery-shot" role="tabpanel" id="gallery-shot-1" aria-labelledby="gallery-tab-1">
-        <img src="./images/radmap-main.png" width="1920" height="1008" loading="lazy" decoding="async"
-             alt="RadMap's main window: the geometry tree of a shielded Mössbauer setup, its six dose maps and its source, the properties of the selected dose map with its effective dose rate of 4.40e-04 ± 5.76e-06 Sv/h, and the setup in the 3D view.">
-        <figcaption>A shielded Mössbauer setup: lead and steel shields, a collimator and a detector, with six dose maps around it. The selected map shows its dose rate with its uncertainty.</figcaption>
+        <img src="./images/radmap-results.png" width="1918" height="1006" loading="lazy" decoding="async"
+             alt="RadMap's main window with a room in the 3D view: see-through grey concrete walls, a waste drum and a pipe, and dose maps coloured by their ambient dose equivalent rate, from dark blue near the drum to pale yellow behind the back wall. The legend's scale runs from 5.30e-05 to 3.48e-07 Sv/h and marks the selected Doorway map at 5.72e-06, which the properties panel gives as 5.72e-06 ± 8.50e-08 Sv/h.">
+        <figcaption>The results view: every dose map coloured by its dose rate on a log scale, and the selected map's rate marked on the scale and given with its uncertainty.</figcaption>
       </figure>
       <figure class="gallery-shot" role="tabpanel" id="gallery-shot-2" aria-labelledby="gallery-tab-2" hidden>
+        <img src="./images/radmap-material-view.png" width="1918" height="1008" loading="lazy" decoding="async"
+             alt="The same room coloured by material: concrete floor and walls in lavender, a steel pipe in brown, the iron waste drum in teal and outlined as selected, and a lead shield in dark purple, with a legend naming each material and the world's air.">
+        <figcaption>Colours by material: every solid in its material's colour, with a legend, to check the model before a run.</figcaption>
+      </figure>
+      <figure class="gallery-shot" role="tabpanel" id="gallery-shot-3" aria-labelledby="gallery-tab-3" hidden>
         <img src="./images/radmap-materials.png" width="1046" height="795" loading="lazy" decoding="async"
              alt="The material editor showing iron-ore-concrete, density 3.80 g/cm³, as a material mix by mass fraction: Fe 0.5, O 0.2, CONCRETE 0.175 and WATER 0.125.">
         <figcaption>A material mixed from other materials by mass fraction: concrete with iron ore.</figcaption>
       </figure>
-      <figure class="gallery-shot" role="tabpanel" id="gallery-shot-3" aria-labelledby="gallery-tab-3" hidden>
+      <figure class="gallery-shot" role="tabpanel" id="gallery-shot-4" aria-labelledby="gallery-tab-4" hidden>
         <img src="./images/radmap-report.png" width="1200" height="1029" loading="lazy" decoding="async"
              alt="The first page of a RadMap PDF report: the project name, RadMap version, date and run ID, the number of primary particles, and tables of the dose maps with their dose rates, the source and the data sources.">
         <figcaption>The first page of the PDF report: the run, every dose map with its dose rate and uncertainty, the sources and the publications behind the numbers.</figcaption>
